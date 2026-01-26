@@ -6,6 +6,7 @@
 - Evaluation & future collab
 - Meetings; when, where and what
 - Problem statement
+- (Timeline)
 
 
 # 26/1 M
@@ -14,10 +15,17 @@
 - Evaluation of RP
 - Thesis content ideas
 - Problem statement & RQ's
+- Our work process
 
-## Thesis
+### Thesis content
 - User testing ArchLens
 - Both onboarding (green) and during dev (red)
 - Same users (devs) in both tests
 - We create one or two test projects
 - On the side: Small code updates, but no larger features
+
+### Process
+- Scrum-like
+- Sprints/milestones with subgoals (timeline is crucial!)
+- Retro with reflection and evaluation
+- Continuously updating and syncing our work
