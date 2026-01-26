@@ -1,8 +1,8 @@
-(_MLDV claims to help with x, y and z. ArchLens creates MLDV. Does ArchLens help with x, y and z? _)
+( _MLDV claims to help with x, y and z. ArchLens creates MLDV. Does ArchLens help with x, y and z? _ )
 
-Multi-level dependency views are visualizations of the inner workings of software with multiple scopes. It is argued by many (Whiting & Andrews 2020;XXX) that multi-level dependency views can help developers in several ways; understanding a code-base, on-boarding new developers, as documentation of the system, to keep architectural constraints during feature development, while bug-fixing, and more. These can be split into two overall purposes: 1. Understanding (legacy) code, and 2. During (feature) development.
+Multi-Level Dependency Views (MLDVs) are visualizations of the inner workings of software with multiple scopes. It is argued by many (Whiting & Andrews 2020;XXX) that MLDVs can help developers in several ways; understanding a code-base, on-boarding new developers, as documentation of the system, to keep architectural constraints during feature development, while bug-fixing, and more. These can be split into two overall purposes: 1. Understanding code, and 2. During development.
 
-ArchLens is a tool that can create multi-level dependency views of a system automatically, directly from a popular IDE, namely VS Code. It tries to bring multi-level dependency views as close to developers as possible.
+ArchLens is a tool that can create MLDVs of a system automatically, directly from a popular IDE, namely VS Code. It tries to bring MLDVs as close to developers as possible.
 
 In this project, we will test whether ArchLens actually helps with the purposes previously mentioned. Specifically, we want to answer the following research questions:
 
