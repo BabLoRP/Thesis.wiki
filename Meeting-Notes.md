@@ -24,6 +24,8 @@
 - We create one or two test projects
 - On the side: Small code updates, but no larger features
 
+![Thesis brainstorm](https://github.com/user-attachments/assets/34fb9ef7-6583-4aa8-84ec-7e3d3637fc54)
+
 ### Process
 - Scrum-like
 - Sprints/milestones with subgoals (timeline is crucial!)
