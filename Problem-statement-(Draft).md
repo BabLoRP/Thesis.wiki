@@ -1,5 +1,3 @@
-( _MLDV claims to help with x, y and z. ArchLens creates MLDV. Does ArchLens help with x, y and z? _ )
-
 Multi-Level Dependency Views (MLDVs) are visualizations of the inner workings of software with multiple scopes. It is argued by many (Whiting & Andrews 2020; Pinzger et al. 2008) that MLDVs can help developers in several ways; understanding a code-base, on-boarding new developers, as documentation of the system, to keep architectural constraints during feature development, while bug-fixing, and more. These can be split into two overall purposes: 1. Understanding code, and 2. During development.
 
 ArchLens is a tool that can create MLDVs of a system automatically, directly from a popular IDE, namely VS Code. It tries to bring MLDVs as close to developers as possible.
