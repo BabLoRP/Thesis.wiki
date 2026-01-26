@@ -6,7 +6,6 @@
 - Evaluation & future collab
 - Meetings; when, where and what
 - Problem statement
-- (Timeline)
 
 
 # 26/1 M
