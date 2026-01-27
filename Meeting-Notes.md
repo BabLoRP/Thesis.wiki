@@ -1,11 +1,9 @@
 # 27/1 Tu
 
 ## Agenda
-
-## Mircea
-- Evaluation & future collab
-- Meetings; when, where and what
-- Problem statement
+- Mircea sick, no meeting
+- Research on program comprehension, onboarding, multi-views etc.
+- Finish preliminary problem statement, send to Mircea
 
 
 # 26/1 M
