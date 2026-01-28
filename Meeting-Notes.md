@@ -33,3 +33,5 @@
 - Sprints/milestones with subgoals (timeline is crucial!)
 - Retro with reflection and evaluation
 - Continuously updating and syncing our work
+
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/5715b6e0-affe-4887-9044-7a7df53eaf19" />
