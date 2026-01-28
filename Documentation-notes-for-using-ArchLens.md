@@ -13,6 +13,10 @@ In virtual env where extension is going to run:
 
 This will automatically use the newest local ArchLens.
 
+### REMEMBER
+
+...to Build the .NET project (without a OutputType in the .csproj file). This makes a new DLL which is used by the CLI.
+
 
 ## Folder structure for Python projects
 
