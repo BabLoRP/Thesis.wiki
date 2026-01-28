@@ -1,3 +1,8 @@
+# 28/1 W
+
+## Agenda
+- Creating backlog & iterations (backlog planning??)
+
 # 27/1 Tu
 
 ## Agenda
