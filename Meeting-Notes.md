@@ -6,6 +6,9 @@
 - Communication
 - Next meeting(s)
 
+<img width="1627" height="350" alt="Online Gantt 20260204" src="https://github.com/user-attachments/assets/30a131d9-fe51-4a2e-8320-4901c8f25f41" />
+
+
 # 28/1 W
 
 ## Agenda
