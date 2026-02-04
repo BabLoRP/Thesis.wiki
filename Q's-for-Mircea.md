@@ -1,6 +1,4 @@
 (Continuous)
 
-- Evaluation, what do you need from us?
-- Problem statement
-
-- Timeline
+- Which measures make sense to use when testing architectural awareness?
+- How many test subjects?
