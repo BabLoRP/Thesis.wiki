@@ -2,9 +2,11 @@
 
 ## Meeting with Mircea
 - Project - agree on what we are doing, present our idea ala pitch
-- Overall time schedule, current iteration
+- Overall time schedule (see image)
 - Communication
+  - Is there something better than email? How fast can we expect answers?
 - Next meeting(s)
+  - Wednesdays?
 
 <img width="1627" height="350" alt="Online Gantt 20260204" src="https://github.com/user-attachments/assets/30a131d9-fe51-4a2e-8320-4901c8f25f41" />
 
