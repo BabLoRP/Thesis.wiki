@@ -1,3 +1,11 @@
+# 4/2 W
+
+## Meeting with Mircea
+- Project - agree on what we are doing, present our idea ala pitch
+- Overall time schedule, current iteration
+- Communication
+- Next meeting(s)
+
 # 28/1 W
 
 ## Agenda
@@ -34,4 +42,4 @@
 - Retro with reflection and evaluation
 - Continuously updating and syncing our work
 
-<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/5715b6e0-affe-4887-9044-7a7df53eaf19" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/5715b6e0-affe-4887-9044-7a7df53eaf19" />
