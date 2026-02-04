@@ -14,7 +14,8 @@
 - Controlled user studies do not bring much value IRL, but are easier
 - Companies will give much value, 3 ish teams, introduce and let them use it some weeks
 - Testing usability, can people understand to define views etc.
-- We have time, use it to code ArchLens well, leave it in good shape 
+- We have time, use it to code ArchLens well, leave it in good shape
+![IMG_0021](https://github.com/user-attachments/assets/0ce19310-23de-4cd1-9465-614aa647b1ef)
 
 
 # 28/1 W
