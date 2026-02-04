@@ -8,7 +8,13 @@
 - Project - agree on what we are doing, present our idea ala pitch
 - Overall time schedule (see image)
 
-<img width="1627" height="350" alt="Online Gantt 20260204" src="https://github.com/user-attachments/assets/30a131d9-fe51-4a2e-8320-4901c8f25f41" />
+<img width="1000" height="200" alt="Online Gantt 20260204" src="https://github.com/user-attachments/assets/30a131d9-fe51-4a2e-8320-4901c8f25f41" />
+
+### Project thoughts
+- Controlled user studies do not bring much value IRL, but are easier
+- Companies will give much value, 3 ish teams, introduce and let them use it some weeks
+- Testing usability, can people understand to define views etc.
+- We have time, use it to code ArchLens well, leave it in good shape 
 
 
 # 28/1 W
