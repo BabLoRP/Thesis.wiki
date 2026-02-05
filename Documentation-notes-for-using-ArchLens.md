@@ -21,3 +21,8 @@ This will automatically use the newest local ArchLens.
 ## Folder structure for Python projects
 
 To get dependency-arrows and not just folders when running Python projects, there can only be one level of depth from where your VS Code is rooted to the source folder. Meaning `rootFolder` can only have depth 1, for instance: "src".
+
+
+# Debugging C\#
+
+In csproj, add `<OutputType>Exe</OutputType>`
