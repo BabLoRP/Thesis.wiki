@@ -1,0 +1,19 @@
+# Qualitative
+- Solita:
+  - Kenneth
+  - Markus
+  - Steen
+  - Morten Mygind
+- Færdiguddannede venner:
+  - Isabella
+  - Andreas Tietgen
+  - Freddy (Rothe)
+  - Philip Flyvholm
+  - Mads Cornelius
+  - Adrian
+  - Albert
+  - Nadja
+  - Emil Østergaard
+  - Anne Mendelssohn
+  - (Stefan Hertz (Scrum master))
+- (Lottes forældre?)
