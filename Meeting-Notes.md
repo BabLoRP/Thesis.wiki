@@ -7,8 +7,18 @@
 - Backup of second round: More group discussions
 
 ## Meeting with Mircea
+- Think deeply about what the problem to solve is
 - Testing
+  - Still want to talk to companies, we want to collect different professionals
+  - Defining views is a big part of using ArchLens
+  - Ask open source projects: "Hey, here is ArchLens"
+  - Advantage: No security issues with open source
+  - Longitudinal test with Diff view: Add link for feedback
 - Timeline
+- Until next time: We make list of who to ask, Mircea makes list, we see if we can find enough to make it work
+- Idea: Adding modules that are not included in any views
+- Glob-based pattern matching
+- Documentation & user guides
 
 
 # 4/2 W
