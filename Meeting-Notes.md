@@ -5,6 +5,7 @@
 - Second round: Lab test of use case most mentioned in first round
 - Need to make timeline
 - Backup of second round: More group discussions
+- Alternative: Parallel tests with private and open source, still have focus groups (longitudinal vs time-box)
 
 ## Meeting with Mircea
 - Think deeply about what the problem to solve is
