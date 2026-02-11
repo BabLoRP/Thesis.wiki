@@ -1,3 +1,16 @@
+# 11/2 W
+
+## Test thoughts
+- First round: Group discussion, 5 devs with architectural knowledge
+- Second round: Lab test of use case most mentioned in first round
+- Need to make timeline
+- Backup of second round: More group discussions
+
+## Meeting with Mircea
+- Testing
+- Timeline
+
+
 # 4/2 W
 
 ## Meeting with Mircea
