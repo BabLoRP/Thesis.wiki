@@ -1,3 +1,25 @@
+# 13/2 F
+
+## Test thoughts - again
+- We need to go with our gut, which is to do controlled lab, A/B testing
+- We need to research:
+  - Good controlled labs and A/B tests
+  - How to setup good system to use in testing
+  - Which architectural violations are most common (to add to test)
+- Initial survey with background info
+- Final group session with feedback and experiences
+
+### New test proposal
+_Violation prevention during feature implementation: ArchLens versus baseline tooling_
+- We define an intended dependency policy (layering rules, forbidden edges, perhaps a small set of domain boundaries) and instrument a feature task that - can be implemented correctly in more than one way, but where some ways introduce violations.
+- Participants implement the feature under two conditions: with and without ArchLens.
+- The primary outcomes are the number and severity of violations introduced, plus secondary metrics such as change size and unnecessary coupling.
+- End with group interviews, how was it? Any features you think are missing?
+
+### New timeline
+<img width="800" height="200" alt="Online Gantt 20260213" src="https://github.com/user-attachments/assets/94875d73-c20e-430d-9a1a-c8b9f1ce283c" />
+
+
 # 11/2 W
 
 ## Test thoughts
