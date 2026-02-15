@@ -1,3 +1,12 @@
+# 16/2 M
+- Mail to Mircea
+- Diff render:
+  - GitUrl vs current config
+  - Exception when snapshot is not there, better way to handle? Is it okay to expect users to commit snapshots?
+  - Is same use case okay?
+  - Git snapshot manager save graph async
+
+
 # 13/2 F
 
 ## Test thoughts - again
