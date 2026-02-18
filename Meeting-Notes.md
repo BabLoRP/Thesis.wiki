@@ -1,3 +1,21 @@
+# 18/2 W
+- PR's: Ask Mircea on diff render and dependency graph structure
+- Response from Mircea:
+  - Focus on what is our research question, how do we design the test to support that?
+  - Number of participants and specific metrics can come later
+
+## Research question
+- (Current: To what extent does ArchLens improve developers’ architectural awareness of a system?)
+- Does the use of ArchLens by developers reduce the number of dependency violations introduced by feature implementations? (Development)
+- Does the use of ArchLens by developers improve the developers ability to detect and correct dependency violations? (Code review)
+- ArchLens vs static dependency documentation
+
+## Meeting with Mircea
+- Research question
+- PR's and backlog
+- Until next time: Use feedback on RQ to shape test and metrics, iterate
+
+
 # 16/2 M
 - Mail to Mircea
 - Diff render:
