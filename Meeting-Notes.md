@@ -12,6 +12,16 @@
 
 ## Meeting with Mircea
 - Research question
+  - Beware it is not too obvious the result, requiring many iterations to ensure a good question/hypothesis and good way to test
+  - What's the one variable we change
+  - Code review might be interesting
+    - Challenge: Introducing the system, code review on a new system is not easy
+    - Validity question: PR review is not done by new developers
+- View definition is also a part of it, could be evaluation in itself
+  - Can AI help view definition
+  - "Collogical?" validity - look at actual older PR's, open source history
+  - Related work: Are developers aware of their architectural changes
+- "If its meaningful there will be related work"
 - PR's and backlog
 - Until next time: Use feedback on RQ to shape test and metrics, iterate
 
