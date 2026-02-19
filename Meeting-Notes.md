@@ -1,3 +1,14 @@
+# 19/2 Th
+
+## Testing options
+- Feature implementation (combined with onboarding, see [this article](https://arxiv.org/pdf/2103.05055))
+- PR review
+  - Unnatural to review PRs in a system you do not know?
+- Defining the views vs getting the views: Understanding of the system
+  - Extra time for the view-definers?
+- Using ArchLens vs static documentation when onboarding new devs
+
+
 # 18/2 W
 - PR's: Ask Mircea on diff render and dependency graph structure
 - Response from Mircea:
