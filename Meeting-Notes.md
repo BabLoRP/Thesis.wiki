@@ -1,3 +1,15 @@
+# 23/2 M
+
+## Testing
+- We stick to feature dev
+- Single variable: With/without ArchLens
+- Can use Copilot? Check what it can do
+- Can use LLM's? Yes
+  - Time is a factor here
+  - Dont mention
+- Everyone uses VS Code
+
+
 # 19/2 Th
 
 ## Testing options
