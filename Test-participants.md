@@ -1,10 +1,17 @@
-# Qualitative
-- Solita:
-  - Kenneth
-  - Markus
-  - Steen
-  - Morten Mygind
-- Færdiguddannede venner:
+# Participants
+- Solita: Ca. 5
+- ITU venner: 10-20
+  - David
+  - Niko
+  - Dea
+  - Gustav
+  - Rasmus
+  - Patrick
+  - Tobias
+  - Rakul
+  - Scroll folk
+  - Opslag på FB
+- Færdiguddannede venner: 5-10
   - Isabella
   - Andreas Tietgen
   - Freddy (Rothe)
@@ -12,8 +19,8 @@
   - Mads Cornelius
   - Adrian
   - Albert
-  - Nadja
-  - Emil Østergaard
-  - Anne Mendelssohn
-  - (Stefan Hertz (Scrum master))
-- (Lottes forældre?)
+  - Mille
+  - Sarah
+  - Malin
+- Andre:
+  - Lottes ven Bjørn (datamatiker)
