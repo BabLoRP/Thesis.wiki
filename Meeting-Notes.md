@@ -9,6 +9,22 @@
   - Dont mention
 - Everyone uses VS Code
 
+## Test practicalities
+- Three weeks for testing, easter NOT included
+- Three time slots to choose from per day
+- Each time slot is 3 hours:
+  - 30 min welcome and intro
+  - 2 h test (perform tasks)
+  - 30 min focus group interview & quick end survey
+- We brings snacks & drinks
+  - Morning: Buns/croissants & coffee
+  - Afternoon: Snacks/cake & soda/beer
+  - Evening: Light dinner (pasta salad, bread etc.) & soda/beer 
+- Deadline for signups: 16/3, we send out confirmations 17/3
+- Signup sheet: [link](https://docs.google.com/spreadsheets/d/1_g7pOmHpR4sLfcgiGPvRjQiWT7hzlwwFoHJOj7Q1tEw/edit?gid=0#gid=0)
+
+<img width="800" height="200" alt="Online Gantt 20260223" src="https://github.com/user-attachments/assets/76bed19f-0024-46e1-9b02-372f524ab086" />
+
 
 # 19/2 Th
 
