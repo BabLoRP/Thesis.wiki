@@ -1,3 +1,19 @@
+# 25/2 W
+
+## Meeting with Mircea
+- Single variable: Static diagram vs live diagram
+  - Especially since it is now faster
+- Add qualitative analysis after quantitative
+- Search for open source system to use and extend upon
+  - Too much time to implement ourselves
+- Tasks need to be easy to fail
+- Maybe add time pressure so the control group "forget" the architecture
+- No diff, just IDE
+  - Add notification that a view has a change (extension)
+- Mircea has access to PyPI, we need to test setup before lab
+- Extra meeting Monday 15:00, focus on just the code
+
+
 # 23/2 M
 
 ## Testing
