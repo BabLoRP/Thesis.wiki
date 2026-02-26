@@ -1,3 +1,16 @@
+# Complete step by step
+
+- Clone BabLoRP/ArchLens
+- Copy ArchLens DLL to a known location (like desktop)
+- In BabLoRP/ArchLens repo:
+  - Add path to ArchLens DLL in `clr.AddReference` in `cli_interface.py` (WITHOUT .dll)
+- Clone your repo
+- In repo:
+  - Create venv and activate (NOT Python 14! Python 12 and 10 works)
+  - `pip install -e "<path-to-local-archlens/src/python>"`
+  - `pip install pythonnet`
+  - Run ArchLens setup
+
 # requirements.txt
 
 Remember to add `pythonnet` at some point (not pre version!)
