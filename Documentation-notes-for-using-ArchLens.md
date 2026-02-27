@@ -11,9 +11,9 @@
 
 # Developing ArchLens
 
-Build dotnet project:
+Publish dotnet project:
 
-`dotnet build "<path-to-archlens>\src\c-sharp\Archlens.csproj" -o "<path-to-archlens>\src\python\src\.dotnet"`
+`dotnet publish "<path-to-archlens>\src\c-sharp\Archlens.csproj" -o "<path-to-archlens>\src\python\src\.dotnet"`
 
 This will add the output files, including the Archlens DLL, to the '.dotnet' folder so it is available from the cli.
 
