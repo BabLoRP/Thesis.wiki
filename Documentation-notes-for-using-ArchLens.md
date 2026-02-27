@@ -1,4 +1,4 @@
-# Complete step by step
+# Running ArchLens step by step
 
 - Clone BabLoRP/ArchLens
 - Copy ArchLens DLL to a known location (like desktop)
@@ -11,10 +11,13 @@
   - `pip install pythonnet`
   - Run ArchLens setup
 
-# requirements.txt
 
-Remember to add `pythonnet` at some point (not pre version!)
-Works for Python 10.2 at least
+# Developing ArchLens
+
+Build dotnet project:
+
+`dotnet build "<path-to-archlens>\src\c-sharp\Archlens.csproj" -o "<path-to-archlens>\src\python\src\dotnet"`
+
 
 # Extension
 
