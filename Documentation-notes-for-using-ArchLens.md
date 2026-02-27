@@ -1,15 +1,12 @@
 # Running ArchLens step by step
 
-- Clone BabLoRP/ArchLens
-- Copy ArchLens DLL to a known location (like desktop)
-- In BabLoRP/ArchLens repo:
-  - Add path to ArchLens DLL in `clr.AddReference` in `cli_interface.py` (WITHOUT .dll)
+- Clone `https://github.com/BabLoRP/ArchLens`
 - Clone your repo
 - In repo:
   - Create venv and activate (NOT Python 14! Python 12 and 10 works)
-  - `pip install -e "<path-to-local-archlens/src/python>"`
-  - `pip install pythonnet`
-  - Run ArchLens setup
+  - In venv run: `pip install -e "<path-to-local-archlens/src/python>"`
+  - Run ArchLens setup (and if that doesn't work make a config file called `archlens.json`)
+  - Run ArchLens open graph
 
 
 # Developing ArchLens
@@ -17,6 +14,8 @@
 Build dotnet project:
 
 `dotnet build "<path-to-archlens>\src\c-sharp\Archlens.csproj" -o "<path-to-archlens>\src\python\src\dotnet"`
+
+This will add the output files, including the Archlens DLL, to the dotnet folder so it is available from the cli.
 
 
 # Extension
