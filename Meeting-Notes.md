@@ -1,3 +1,10 @@
+# 4/3 W
+
+## Meeting with Mircea
+- Not too big
+- xUnit, Moq etc.
+- Use Google BigQuery to search for repos with right size and language
+
 # 25/2 W
 
 ## Meeting with Mircea
