@@ -1,20 +1,22 @@
-# Participants
-- Solita: Ca. 5
-- ITU venner: 10-20
+# To message personally
+- Last standers discord group
   - David
   - Niko
   - Dea
   - Gustav
   - Rasmus
   - Patrick
-  - Tobias
-  - Rakul
-  - Scroll folk
-  - Opslag på FB
-- Færdiguddannede venner: 5-10
+- Netlight friends
   - Isabella
   - Andreas Tietgen
   - Freddy (Rothe)
+
+# Already written to
+- Solita
+- Rakul, Sara (Lotte PSA)
+- Scroll folk
+- Opslag på FB
+- Discord: Hygge gruppe
   - Philip Flyvholm
   - Mads Cornelius
   - Adrian
@@ -22,5 +24,5 @@
   - Mille
   - Sarah
   - Malin
-- Andre:
-  - Lottes ven Bjørn (datamatiker)
+  - Thomas
+  - ...
