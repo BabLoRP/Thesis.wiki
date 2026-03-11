@@ -1,3 +1,37 @@
+# 11/3 W
+
+## Meeting with Mircea
+- Test repo:
+  - ArchLens too "easy" to follow architecture
+  - Try to find tasks for ArchLens, maybe there is something there
+  - We have Thickets (made with Claude), but lets see if we can avoid using it
+- RQ: Sound good! Yay!
+  - Maybe split RQ2 in 2; task completion time & confidence
+  - Does confidence fit better in RQ3?
+- If snack budget too large, let him know, can maybe reimburse
+- Surveys:
+  - Years of experience, be specific
+  - Worked on a project with policy: Be specific, separate dependency policy and architecture / "where architecture was an important part of the development" / "have you been on a project with architectural diagrams"
+  - Confidence: Explicit, match with intro to experiments
+  - Control group, introducing archlens, avoid too biased. Trust what people do, not say. Maybe brainstorm/discuss in the group without talking about the tool. Painpoints, do they encounter these problems elsewhere
+  - Treatment: Did you define new views: Is it relevant? Is it realistic?
+- Focus groups:
+  - Open group discussion
+- Experiment: Recording screen?
+  - Takes a lot of space, Mircea can maybe help find
+  - Maybe compress/analyze locally before they share it
+  - Do we have time to analyze it? Do not NEED to analyze it all, good as back-up
+  - Maybe we walk around and take notes during experiment instead
+- PyPi: Publish as soon as merged into main repo. Very fast, no worry
+- Java project: Look at pom, just use those modules in one view
+- Next week also online
+
+## RQ Draft
+- [RQ1:] (Primary) To what extent does access to interactive, tool-generated dependency visualisation reduce the number of dependency-policy violations introduced during feature implementation, compared with static dependency policy documentation alone?
+- [RQ2:] (Secondary) How does access to such tooling affect task completion time and developer confidence in dependency policy conformance?
+- [RQ3:] (Secondary) How do developers perceive and use dependency visualisation during feature implementation, and what barriers to adoption emerge?
+
+
 # 4/3 W
 
 ## Meeting with Mircea
