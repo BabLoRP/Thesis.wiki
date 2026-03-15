@@ -13,9 +13,8 @@
 
 # Application → Infra
 
-* `~~DependencyGraphBuilder` or `ChangeDetector` needs namespaces from `CsharpSyntaxWalkerParser`~~
+* ~~`DependencyGraphBuilder` or `ChangeDetector` needs namespaces from `CsharpSyntaxWalkerParser`~~
 * ~~The two use cases concretely uses the  relevant snapshot manager~~
-
   * ~~Diff needs snapshotgraph unchanged (actual issue)~~
 * ~~Put the two use cases together, split on `ConfigManager.GetDiff()`~~
 * ~~Add `ExclusionManager` in Infra, used by `ChangeDetector`~~
@@ -23,12 +22,10 @@
 # Domain → Application
 
 * Renderer using `ChangeDetector.IsExcluded` or `ExclusionRules`
-
   * “Render excluded folders with dark red color”
 * Move things out of `ProjectDependencyGraph` into `DependencyGraphBuilder`
 * Add utils for exclusions calling the `changedetector`
 * Since PathNormaliser is mainly used by ChangeDetector and DependencyGraphBuilder, move to Application
-
   * (Forgetting ProjectDependencyGraph or RelativePath)
   * Stop having utils? Or just move utils to Application
   * According to [https://medium.com/@albinaji.official/clean-architecture-in-action-design-robust-applications-that-last-1ae6d093c6a8](https://medium.com/@albinaji.official/clean-architecture-in-action-design-robust-applications-that-last-1ae6d093c6a8) Utils should be in Infra
@@ -37,32 +34,26 @@
 
 * `ProjectDependencyGraph` needs namespaces from `CsharpSyntaxWalkerParser`
 * Serializer should use `JsonRenderer`
-
   * Or move serialization logic to a `BinaryRenderer`
 * Utils using `ConfigManager` functions like `GetFullRootPath` or `NormalizaExtension` or `MapPath`
 
 # Other
 
-* `~~ConfigManager` should be a singleton style config container that all others query for configs instead of sending config around~~
+* ~~`ConfigManager` should be a singleton style config container that all others query for configs instead of sending config around~~
 * Moving towards layered architecture
-
   * Metrics are not primarily violations but completion time (and maybe confidence?)
   * `Program.cs` should now only depend on Infra
   * Infra should depend on services in Application
 * Move something from Domain to Infra currently used by Application
-
   * `RendererBase`
   * Remember to update namespace
 * ~~Implement something that should have an interface~~
-
   * Repository
 * ~~New use case in Application using Infra~~
-  * `~~LoadConfigUseCase~~`
+  * ~~`LoadConfigUseCase`~~
 * Add `UseCaseFactory`
-
   * Not sure how to violate architecture here
 * Move loose files out of domain
-
   * Aggregator to tests
   * Serializer to Infra/SnapshotManagers
   * RendererBase to Renderers (problematic)
@@ -75,7 +66,6 @@
 * Should we also have debugging/refactoring tasks?
 * Are they working on a fork, or the same ArchLens as us?
 * How do they run and test their code?
-
   * Not via extension, that would be confusing
   * Unit tests are available, just add more as acceptance criteria? TDD vibes
   * Or just check cli result (is puml best then?)
