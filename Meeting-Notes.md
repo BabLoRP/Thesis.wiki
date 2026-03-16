@@ -1,3 +1,21 @@
+# 16/3 M
+
+## Today
+- Survey fixes + focus group questions
+- Draft of timeslots + messages
+- Program clean-up, making ready for test repos and merging in 
+- Guide for how to deliver tasks
+
+## Later this week
+- Experiment tasks
+- Test repos
+- Finalize timeslots
+- Test rabbit Simon this weekend
+
+## Q's for Mircea
+- How do they test without using ArchLens?
+- PyPi publish
+
 # 11/3 W
 
 ## Meeting with Mircea
