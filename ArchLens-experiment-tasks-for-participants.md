@@ -12,20 +12,21 @@ Implement a `Logger` class in the Infra folder with three methods that format an
 - There is a `LogError` method taking in a string, printing "ERROR: {input}"
 
 ### 1b
-Use the logger to log the size of the result of  running serialization in the `DependencyGraphSerializer`.
+Use the logger to log the size of the result of running serialization in the `DependencyGraphSerializer`.
 
 **Acceptance criteria**
-- When serialization finishes, before the result is returned, the size of the byte[] is logged
+- When serialization finishes, before the result is returned, the size of the byte[] is logged at information level
+- If the byte[] is empty, it is logged at warning level instead
 
 
 ### 1c
 Use the logger to log the file name used in `SaveViewToFileAsync` in `RendererBase`.
 
 **Acceptance criteria**
-- During `SaveViewToFileAsync`, the complete file name is logged
+- During `SaveViewToFileAsync`, the complete file name is logged at information level
 
 ### 1d
-Use the logger to log whether `UpdateGraphUseCase` is running with diff or not.
+Use the logger to log at information level whether `UpdateGraphUseCase` is running with diff or not.
 
 **Acceptance criteria**
 - `UpdateGraphUseCase` logs "Running diff use case" if diff is true
