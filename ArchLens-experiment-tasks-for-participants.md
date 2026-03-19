@@ -3,13 +3,13 @@
 ## 1 - Logging
 
 ### 1a
-Implement a `Logger` class in the Infra folder with a simple `Log(string)` method that prints the string in the console.
+Implement a `Logger` class in the Infra folder with three methods that format and print the input to the console. `LogInformation`, `LogWarning` and `LogError`. The methods do not return anything, only prints the input.
 
 **Acceptance criteria**
 - There is a `Logger` class in the Infra folder
-- There is a `Log` method taking in a string and returning nothing
-- The method prints the input to the console
-
+- There is a `LogInformation` method taking in a string, printing "INFO: {input}"
+- There is a `LogWarning` method taking in a string, printing "WARN: {input}"
+- There is a `LogError` method taking in a string, printing "ERROR: {input}"
 
 ### 1b
 Use the logger to log the size of the result of  running serialization in the `DependencyGraphSerializer`.
