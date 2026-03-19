@@ -1,0 +1,103 @@
+# Tasks
+
+## 1 - Logging
+
+### 1a
+Implement a `Logger` class in the Infra folder with a simple `Log(string)` method that prints the string in the console.
+
+**Acceptance criteria**
+- There is a `Logger` class in the Infra folder
+- There is a `Log` method taking in a string and returning nothing
+- The method prints the input to the console
+
+
+### 1b
+Use the logger to log the size of the result of  running serialization in the `DependencyGraphSerializer`
+
+**Acceptance criteria**
+- When serialization finishes, before the result is returned, the size of the byte[] is logged
+
+
+### 1c
+Use the logger to log the file name used in `SaveViewToFileAsync` in `RendererBase`
+
+**Acceptance criteria**
+- During `SaveViewToFileAsync`, the complete file name is logged
+
+
+## 2 - Exclusions
+
+### 2a
+All the logic for exclusions that is currently in the  `ChangeDetector`class should be moved to it own class called `ExclusionManager`
+
+**Acceptance criteria**
+- There is a class called `ExclusionManager`
+- The class contains public methods:
+  - `IsExcluded`
+  - `NormalizeExclusionEntry`
+  - `CompileExclusions`
+  - `GetExclusionRules`
+
+
+## 3 - ConfigManager
+
+### 3a
+Instead of loading and then parsing all the configs around, the `ConfigManager` should be a singleton-style object with query methods for getting the 4 options.
+
+**Acceptance criteria**
+- There is a `GetBaseOptions` method
+- There is a `GetParserOptions` method
+- There is a `GetRenderOptions` method
+- There is a `GetSnapshotOptions` method
+- `LoadAsync` does not return anything
+- The options are no longer moved around, but only queried and used when needed
+
+
+### 3b
+The loading of the configs should no longer be in the `ConfigManager` itself, but in a new `LoadConfigUseCase` that initializes the `ConfigManager`.
+
+**Acceptance criteria**
+- There is a `LoadConfigUseCase`
+- The use case contains all the logic for loading the config from the file
+- The use case initializes the `ConfigManager`, or if it already exists, updates the configs
+
+
+## 4 - Repository
+
+### 4a
+Implement a basic Repository class, it should be in Infra and contain the methods `string GetSnapshot()` and `void SetSnapshot(string)`. For now, `GetSnapshot` should always return an empty string.
+
+**Acceptance criteria**
+- There is a Repository class
+- There is a `GetSnapshot` method that returns ""
+- There is a `SetSnapshot` method that takes in a string and currently does nothing
+
+
+### 4b
+Use the previously implemented `GetSnapshot` in the `UpdateGraphUseCase`, such that it uses the repository snapshot if it is not empty, otherwise calls the `SnapshotManager`
+
+**Acceptance criteria**
+- In `UpdateGraphUseCase`, `GetSnapshot` is called
+- If `GetSnapshot` return null or empty string, call `SnapshotManager`
+- Else use the result from `SnapshotManager`
+
+
+## 5 - RendererBase
+
+### 5a
+The `RendererBase` should normalize the `FileExtension` before using it. Beware of correct dots. See `ConfigManager.NormalizeExtension(ext)`
+
+**Acceptance criteria**
+- `RendererBase` normalizes the `FileExtension`
+
+
+## 6 - BinaryRenderer
+
+### 6a
+The `DependencyGraphSerializer` contains logic for serializing to binary, which should be extracted such that binary can be used as a rendering format in the future. Create a `BinaryRenderer` class with the logic for serializing/rendering to binary
+
+**Acceptance criteria**
+- There is a `BinaryRenderer` class extending the `RendererBase` class
+- It contains a `Render` method with the same logic currently in `Serialize`
+
+
