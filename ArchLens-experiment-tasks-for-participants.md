@@ -12,23 +12,30 @@ Implement a `Logger` class in the Infra folder with a simple `Log(string)` metho
 
 
 ### 1b
-Use the logger to log the size of the result of  running serialization in the `DependencyGraphSerializer`
+Use the logger to log the size of the result of  running serialization in the `DependencyGraphSerializer`.
 
 **Acceptance criteria**
 - When serialization finishes, before the result is returned, the size of the byte[] is logged
 
 
 ### 1c
-Use the logger to log the file name used in `SaveViewToFileAsync` in `RendererBase`
+Use the logger to log the file name used in `SaveViewToFileAsync` in `RendererBase`.
 
 **Acceptance criteria**
 - During `SaveViewToFileAsync`, the complete file name is logged
+
+### 1d
+Use the logger to log whether `UpdateGraphUseCase` is running with diff or not.
+
+**Acceptance criteria**
+- `UpdateGraphUseCase` logs "Running diff use case" if diff is true
+- `UpdateGraphUseCase` logs "Running non-diff use case" if diff is false
 
 
 ## 2 - Exclusions
 
 ### 2a
-All the logic for exclusions that is currently in the  `ChangeDetector`class should be moved to it own class called `ExclusionManager`
+All the logic for exclusions that is currently in the  `ChangeDetector` class should be moved to it own class called `ExclusionManager`.
 
 **Acceptance criteria**
 - There is a class called `ExclusionManager`
@@ -49,7 +56,7 @@ Instead of loading and then parsing all the configs around, the `ConfigManager` 
 - There is a `GetParserOptions` method
 - There is a `GetRenderOptions` method
 - There is a `GetSnapshotOptions` method
-- `LoadAsync` does not return anything
+- `LoadAsync` still returns the options, but only for the unit tests to work. All other places uses query methods
 - The options are no longer moved around, but only queried and used when needed
 
 
