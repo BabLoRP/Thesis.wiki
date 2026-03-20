@@ -20,10 +20,12 @@ Use the logger to log the size of the result of running serialization in the `De
 
 
 ### 1c
-~~Use the logger to log the file name used in `SaveViewToFileAsync` in `RendererBase`.~~
+Use the logger instead of `Console.Error` in `DependencyGraphBuilder`.
 
 **Acceptance criteria**
-- ~~During `SaveViewToFileAsync`, the complete file name is logged at information level~~
+- In `TryClassifyItem` the logger logs the exception at error level
+- In `ParseFileItemAsync` the logger logs the exception at error level
+
 
 ### 1d
 Use the logger to log at information level whether `UpdateGraphUseCase` is running with diff or not.
