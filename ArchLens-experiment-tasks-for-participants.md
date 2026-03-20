@@ -57,24 +57,31 @@ All the logic for exclusions that is currently in the  `ChangeDetector` class sh
 ## 3 - ConfigManager
 
 ### 3a
-Instead of loading and then parsing all the configs around, the `ConfigManager` should be a singleton-style object with query methods for getting the 4 options.
+Instead of passing all the configs around, the `ConfigManager` should contain query methods for getting the different options.
 
 **Acceptance criteria**
 - There is a `GetBaseOptions` method
 - There is a `GetParserOptions` method
 - There is a `GetRenderOptions` method
 - There is a `GetSnapshotOptions` method
-- `LoadAsync` still returns the options, but only for the unit tests to work. All other places uses query methods
-- The options are no longer moved around, but only queried and used when needed
-
+- The getters throw an exception if `LoadAsync` has not been run yet (and fields therefore are null)
+- `LoadAsync` still returns the options, but only for the unit tests to work
 
 ### 3b
+In `Program`, the `ConfigManager` is initialized and loaded. Factories receive the options they need using query methods, while the use case should take the whole config manager as a parameter.
+
+**Acceptance criteria**
+- `Program` loads the config
+- All three factories receive their options from config manager query methods
+- The `UpdateGraphUseCase` receives the config manager as a parameter, and queries for the options when needed
+
+### 3c
 The loading of the configs should no longer be in the `ConfigManager` itself, but in a new `LoadConfigUseCase` that initializes the `ConfigManager`.
 
 **Acceptance criteria**
 - There is a `LoadConfigUseCase`
 - The use case contains all the logic for loading the config from the file
-- The use case initializes the `ConfigManager`, or if it already exists, updates the configs
+- The use case initializes the `ConfigManager`
 
 
 ## 4 - Repository
