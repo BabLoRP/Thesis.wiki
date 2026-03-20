@@ -6,7 +6,7 @@
 Implement a `Logger` class in the Infra folder with three methods that format and print the input to the console. `LogInformation`, `LogWarning` and `LogError`. The methods do not return anything, only prints the input.
 
 **Acceptance criteria**
-- There is a `Logger` class in the Infra folder
+- There is a `Logger` class in the Infra folder (remember to add correct namespace)
 - There is a `LogInformation` method taking in a string, printing "INFO: {input}"
 - There is a `LogWarning` method taking in a string, printing "WARN: {input}"
 - There is a `LogError` method taking in a string, printing "ERROR: {input}"
@@ -41,12 +41,17 @@ Use the logger to log at information level whether `UpdateGraphUseCase` is runni
 All the logic for exclusions that is currently in the  `ChangeDetector` class should be moved to it own class called `ExclusionManager`.
 
 **Acceptance criteria**
-- There is a class called `ExclusionManager`
+- There is a class called `ExclusionManager` (remember to add correct namespace)
+- The class contains the `ExclusionRule` record
 - The class contains public methods:
   - `IsExcluded`
   - `NormalizeExclusionEntry`
   - `CompileExclusions`
-  - `GetExclusionRules`
+- The class contains private methods:
+  - `MatchesSuffixPattern`
+  - `ToDirPrefix`
+  - `GetRelative`
+- All methods are static
 
 
 ## 3 - ConfigManager
