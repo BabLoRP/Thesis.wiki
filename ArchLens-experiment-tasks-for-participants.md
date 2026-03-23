@@ -54,9 +54,38 @@ All the logic for exclusions that is currently in the  `ChangeDetector` class sh
 - All methods are static
 
 
-## 3 - ConfigManager
+## 3 - Repository
 
 ### 3a
+Implement a basic Repository class, it should be in Infra and contain the methods `ProjectDependencyGraph? GetSnapshot()` and `void SetSnapshot(ProjectDependencyGraph snapshot)`. For now, `GetSnapshot` should always return null.
+
+**Acceptance criteria**
+- There is a Repository class
+- There is a `GetSnapshot` method that returns null
+- There is a `SetSnapshot` method that takes in a ProjectDependencyGraph and currently does nothing
+
+
+### 3b
+Use the previously implemented `GetSnapshot` in the `UpdateGraphUseCase`, such that it uses the repository snapshot if it is not null, otherwise calls the `SnapshotManager`
+
+**Acceptance criteria**
+- In `UpdateGraphUseCase`, `GetSnapshot` is called
+- If `GetSnapshot` returns null, call `SnapshotManager`
+- For testing reasons, it should be possible to run the use case without a repository
+
+
+## 4 - RendererBase
+
+### 4a
+The `RendererBase` should normalize the `FileExtension` before using it. Beware of correct dots. See `ConfigManager.NormalizeExtension(ext)`
+
+**Acceptance criteria**
+- `RendererBase` normalizes the `FileExtension`
+
+
+## 5 - ConfigManager
+
+### 5a
 Instead of passing all the configs around, the `ConfigManager` should contain query methods for getting the different options.
 
 **Acceptance criteria**
@@ -67,7 +96,7 @@ Instead of passing all the configs around, the `ConfigManager` should contain qu
 - The getters throw an exception if `LoadAsync` has not been run yet (and fields therefore are null)
 - `LoadAsync` still returns the options, but only for the unit tests to work
 
-### 3b
+### 5b
 In `Program`, the `ConfigManager` is initialized and loaded. Factories receive the options they need using query methods, while the use case should take the whole config manager as a parameter.
 
 **Acceptance criteria**
@@ -75,7 +104,7 @@ In `Program`, the `ConfigManager` is initialized and loaded. Factories receive t
 - All three factories receive their options from config manager query methods
 - The `UpdateGraphUseCase` receives the config manager as a parameter, and queries for the options when needed
 
-### 3c
+### 5c
 The loading of the configs should no longer be in the `ConfigManager` itself, but in a new `LoadConfigUseCase` that initializes the `ConfigManager`.
 
 **Acceptance criteria**
@@ -84,44 +113,3 @@ The loading of the configs should no longer be in the `ConfigManager` itself, bu
 - `RunAsync` initializes and returns the `ConfigManager`
 - The `ConfigManager` now takes the four options as parameters in the constructor
 - `Program.cs` runs the use case
-
-
-## 4 - Repository
-
-### 4a
-Implement a basic Repository class, it should be in Infra and contain the methods `ProjectDependencyGraph? GetSnapshot()` and `void SetSnapshot(ProjectDependencyGraph snapshot)`. For now, `GetSnapshot` should always return null.
-
-**Acceptance criteria**
-- There is a Repository class
-- There is a `GetSnapshot` method that returns null
-- There is a `SetSnapshot` method that takes in a ProjectDependencyGraph and currently does nothing
-
-
-### 4b
-Use the previously implemented `GetSnapshot` in the `UpdateGraphUseCase`, such that it uses the repository snapshot if it is not null, otherwise calls the `SnapshotManager`
-
-**Acceptance criteria**
-- In `UpdateGraphUseCase`, `GetSnapshot` is called
-- If `GetSnapshot` returns null, call `SnapshotManager`
-- For testing reasons, it should be possible to run the use case without a repository
-
-
-## 5 - RendererBase
-
-### 5a
-The `RendererBase` should normalize the `FileExtension` before using it. Beware of correct dots. See `ConfigManager.NormalizeExtension(ext)`
-
-**Acceptance criteria**
-- `RendererBase` normalizes the `FileExtension`
-
-
-## 6 - BinaryRenderer
-
-### 6a
-The `DependencyGraphSerializer` contains logic for serializing to binary, which should be extracted such that binary can be used as a rendering format in the future. Create a `BinaryRenderer` class with the logic for serializing/rendering to binary
-
-**Acceptance criteria**
-- There is a `BinaryRenderer` class extending the `RendererBase` class
-- It contains a `Render` method with the same logic currently in `Serialize`
-
-
