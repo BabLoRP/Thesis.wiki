@@ -1,3 +1,23 @@
+# 23/3 M
+
+## Today
+- Run through the last tasks
+- Add tasks as issues for participants
+- Finish test setup
+  - Remove breaking unit tests
+
+## Later this week
+- Run pilot (Tuesday night?)
+- Focus group questions
+- Introduction - what do we say other than "read the README and how-to-contribute files"
+- Recording, how and with what?
+
+## Mircea
+- Issues
+- Why does it not work for him?
+- SonarQube
+
+
 # 16/3 M
 
 ## Today
