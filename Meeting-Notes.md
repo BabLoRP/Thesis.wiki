@@ -16,6 +16,7 @@
 - Issues
 - Why does it not work for him?
 - SonarQube
+- Exam date
 
 
 # 16/3 M
