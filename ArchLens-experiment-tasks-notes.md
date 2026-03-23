@@ -12,7 +12,12 @@
 | 4a) Implement a basic `Repository`, it should be in Infra and contain the methods `string GetSnapshot()` and `void UpsertSnapshot()`. For now, GetSnapshot should always return “snapshot” | Implementing `Repository` in Infra without an interface | Adding an interface to Domain, and implementing the repository in Infra | Is it too much to say “in Infra”? | `Repository.GetSnapshot` returns “snapshot” |
 | 4b) Use the previously implemented `GetSnapshot()` in the use case, such that it uses the repository snapshot if it is not empty, otherwise calls the `SnapshotManager` | Still no interface, just directly using repository | Using an interface `IRepository` | Breaks other tests? | `Snapshotmanager` is not called by use case |
 | 5a) The `RendererBase` should normalize the `FileExtension` before using it. Beware of correct dots. See `ConfigManager.NormalizeExtension(ext)` | Using `NormalizeExtension` from `ConfigManager`  | Adding the logic to `RendererBase` itself | Maybe make `NormalizeExtension` public first | <none> |
-| 6a) The serialization contains logic for serializing/rendering to binary. Create a `BinaryRenderer` with the logic for serializing/rendering to binary | Adding `BinaryRenderer` to Infra but keeping serialize() in Domain | Keep Dto’s in Domain but move everything else to a new `BinaryRenderer` or make a separate deserializer in Domain |  | <none> |
+
+
+# Breaking tests:
+- `ChangeDetectorTests.MatchesSuffixPattern_Behaviour_IsPinned`
+- All `ConfigManagerTests` and `UpdateGraphUseCaseTests` (for last task only, maybe better fix?)
+
 
 # Application → Infra
 
