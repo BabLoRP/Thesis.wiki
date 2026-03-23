@@ -79,9 +79,11 @@ In `Program`, the `ConfigManager` is initialized and loaded. Factories receive t
 The loading of the configs should no longer be in the `ConfigManager` itself, but in a new `LoadConfigUseCase` that initializes the `ConfigManager`.
 
 **Acceptance criteria**
-- There is a `LoadConfigUseCase`
-- The use case contains all the logic for loading the config from the file
-- The use case initializes the `ConfigManager`
+- There is a `LoadConfigUseCase` with a `RunAsync` method
+- The use case contains all the logic for loading the config from the file, including relevant DTO's
+- `RunAsync` initializes and returns the `ConfigManager`
+- The `ConfigManager` now takes the four options as parameters in the constructor
+- `Program.cs` runs the use case
 
 
 ## 4 - Repository
