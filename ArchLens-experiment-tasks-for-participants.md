@@ -89,21 +89,21 @@ The loading of the configs should no longer be in the `ConfigManager` itself, bu
 ## 4 - Repository
 
 ### 4a
-Implement a basic Repository class, it should be in Infra and contain the methods `string GetSnapshot()` and `void SetSnapshot(string)`. For now, `GetSnapshot` should always return an empty string.
+Implement a basic Repository class, it should be in Infra and contain the methods `ProjectDependencyGraph? GetSnapshot()` and `void SetSnapshot(ProjectDependencyGraph snapshot)`. For now, `GetSnapshot` should always return null.
 
 **Acceptance criteria**
 - There is a Repository class
-- There is a `GetSnapshot` method that returns ""
-- There is a `SetSnapshot` method that takes in a string and currently does nothing
+- There is a `GetSnapshot` method that returns null
+- There is a `SetSnapshot` method that takes in a ProjectDependencyGraph and currently does nothing
 
 
 ### 4b
-Use the previously implemented `GetSnapshot` in the `UpdateGraphUseCase`, such that it uses the repository snapshot if it is not empty, otherwise calls the `SnapshotManager`
+Use the previously implemented `GetSnapshot` in the `UpdateGraphUseCase`, such that it uses the repository snapshot if it is not null, otherwise calls the `SnapshotManager`
 
 **Acceptance criteria**
 - In `UpdateGraphUseCase`, `GetSnapshot` is called
-- If `GetSnapshot` return null or empty string, call `SnapshotManager`
-- Else use the result from `SnapshotManager`
+- If `GetSnapshot` returns null, call `SnapshotManager`
+- For testing reasons, it should be possible to run the use case without a repository
 
 
 ## 5 - RendererBase
