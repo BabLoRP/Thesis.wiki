@@ -1,10 +1,20 @@
+# 26/3 Th
+
+## Meeting with Mircea
+- Continue from yesterday, test setup
+- Why does it not work for him? Debugging
+- Exam date
+
+
 # 25/3 W
 
 ## Meeting with Mircea
 - Test setup, repos README, how-to-contribute, tasks
-- Why does it not work for him? Debugging
-- Exam date
+  - Trunk branches: Emails too long, maybe make user name instead (wont be anonymous so can be related to name)
+  - As many as possible, as high quality as possible
+  - Stricter with completion time and breaks
 - No meeting next week, Easter
+- Week after: Issues
 
 
 # 23/3 M
