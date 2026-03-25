@@ -1,3 +1,12 @@
+# 25/3 W
+
+## Meeting with Mircea
+- Test setup, repos README, how-to-contribute, tasks
+- Why does it not work for him? Debugging
+- Exam date
+- No meeting next week, Easter
+
+
 # 23/3 M
 
 ## Today
