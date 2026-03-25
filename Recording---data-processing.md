@@ -1,5 +1,7 @@
 # Development
 - Code and survey answers are tied to e-mails
+- Script for getting dependency violations in PUML, connect no. violations with Participant ID's
+  - That data can then be analyzed
 - How to replace code solution e-mails with Participant ID's?
   - Manually writing down relevant answers and solutions with PID and adding that as appendix?
   - Cannot avoid personal info on GitHub - personal account used to push
