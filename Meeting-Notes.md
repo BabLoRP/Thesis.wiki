@@ -2,8 +2,13 @@
 
 ## Meeting with Mircea
 - Continue from yesterday, test setup
+  - Checking compliance for control group, tone down for treatment
+- Pilot study: AI
 - Why does it not work for him? Debugging
+  - "name" in config: "RelevantPrefixes" or similar
 - Exam date
+  - Week 25
+- Next meeting: 10/4 9:00
 
 
 # 25/3 W
