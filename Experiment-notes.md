@@ -8,6 +8,7 @@
 - Fix error test
 - Setup script does not automatically run from powershell (but does from Git Bash)
 - PR: Compare to base or trunk? Draft or not?
+- Pre-survey unclear: Jobs, full-time/part-time
 
 
 # 8/4 16.30-19.30
@@ -62,10 +63,12 @@
 
 
 # 9/4 9-12
+- Some participants might have previous knowledge of archlens, but that should not affect too much
+- More architectural knowledge here, a bit more experience
 
 ## During tasks
-- Start time 
-- End time 
+- Start time: 9.40
+- End time: 11.10
 
 ## Group discussion
 
