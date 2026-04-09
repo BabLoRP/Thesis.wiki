@@ -71,14 +71,46 @@
 # 9/4 9-12
 - Some participants might have previous knowledge of archlens, but that should not affect too much
 - More architectural knowledge here, a bit more experience (all master students)
+- How often do you use Ai to code?
+  - C01: Multiple times a day
+  - C02:
+  - C03:
+  - C04:
 
 ## During tasks
 - Start time: 9.40
 - End time: 11.10
 - 1 is very fast (all done in around 30-35 min), but makes multiple mistakes (AI is probably involved, unit tests are added as well)
-
+  - In general faster
+- Tasks seem "too easy", just return null
+- Task 4 is confusing
 
 ## Group discussion
+- Stor forskel i opgave-sværhedsgrad og typer
+- Ikke så realistiske opgaver ift. en arbejdsplads
+- Fokus på arkitektur forøgedes løbende "ah jeg burde have lavet opgave 1 anderledes"
+- Nemt at gå igennem tasks uden at tænke for meget
+- Ikke noget overblik over kodebase og arkitektur
+- README havde meget fokus på arkitektur, men man blev ikke tvunget til at følge det
+- Et projekt, så ingen tjek på cirkulære dependencies
+- Sidste task var mere kompleks end de første
+- Stor forskel i hvor detaljeret README filer normalt er
+- Mere onboarding end README normalt, men kontekst omkring det betyder en del
+- 1: Glemte README så snart man gik i gang
+- Prøvede at følge arkitekturen, men er usikker
+- Svært at koble kode og README når man ikke har mere overblik over koden og systemet
+- Havde været nemmere hvis man havde haft et helikopter overblik, startede med at kigge på kodebase uden at skulle noget
+- Manglede visualiseringer, figurer i README var ikke nok
+- 1: Arkitektur er en eftertanke, efter implementering
+- Conways law
+- Glemmer det når man koder alene, giver mere mening når man er i et team
+- Hvis man vil have faste regler, så skal de også enforces, ellers kommer der undskyldninger
+  - Svært hvis det skal sættes op tidligt i projektet (AHA - Avoid Hasty Abstractions)
+  - "Det er bare en leg man leger" hvis ikke arkitekturen er bundet i virkeligheden
+- Vandfald vs iterativ process, hvor kommer arkitekturen ind
+  - Løbende adapter på arkitekturen, ikke ændre noget der virker, men hvis mange større ændringer skal det måske kigges ordentligt igennem
+- .NET lægger mere op til arkitektur end fx Python, indbygget i frameworket
+  - (Good quote)
 
 
 # 13/4 16.30-19.30
