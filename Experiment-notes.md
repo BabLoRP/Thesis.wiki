@@ -6,7 +6,7 @@
 - Change to 1 h 30 m, setup takes a long time, especially for treatment
   - Even if you say have these things ready, they will not be ready (which is okay)
 - Fix error test
-- Setup script does not automatically run from powershell
+- Setup script does not automatically run from powershell (but does from Git Bash)
 - PR: Compare to base or trunk? Draft or not?
 
 
