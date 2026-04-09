@@ -71,11 +71,8 @@
 # 9/4 9-12
 - Some participants might have previous knowledge of archlens, but that should not affect too much
 - More architectural knowledge here, a bit more experience (all master students)
-- How often do you use Ai to code?
-  - C01: Multiple times a day
-  - C02:
-  - C03:
-  - C04:
+- How often do you use AI to code?
+  - All: Multiple times a day
 
 ## During tasks
 - Start time: 9.40
