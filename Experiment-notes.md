@@ -9,6 +9,7 @@
 - Setup script does not automatically run from powershell (but does from Git Bash)
 - PR: Compare to base or trunk? Draft or not?
 - Pre-survey unclear: Jobs, full-time/part-time
+- Python and venv not needed for C
 
 
 # 8/4 16.30-19.30
@@ -61,14 +62,21 @@
 - Vidste ikke det var interaktivt
 - Ville gerne have understreget archlens og den usages
 
+## Analysis
+- Task 1: All have violations (but 1 noted that there was a violation)
+- Task 2: No violations, ExclusionManager is in Application
+- Task 3: All who completed have violations
+- Task 4: Started by 1, who moved method to path normalizer, so no violations
 
 # 9/4 9-12
 - Some participants might have previous knowledge of archlens, but that should not affect too much
-- More architectural knowledge here, a bit more experience
+- More architectural knowledge here, a bit more experience (all master students)
 
 ## During tasks
 - Start time: 9.40
 - End time: 11.10
+- 1 is very fast (all done in around 30-35 min), but makes multiple mistakes (AI is probably involved, unit tests are added as well)
+
 
 ## Group discussion
 
