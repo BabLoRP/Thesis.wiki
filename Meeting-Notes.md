@@ -1,3 +1,19 @@
+# 10/4 F
+
+## Meeting with Mircea
+- Participants not using ArchLens: Should we force them? Use first run as pilot?
+  - Okay to add ArchLens demo
+- Self-determining skills and proficiency, too unreliable?
+  - Not going to change surveys
+  - Using years of experience instead
+- Rules or not?
+  - There are many places with strict rules, it is not used much. ArchLens is different
+  - ArchLens as an onboarding tool
+- Important quotes we translate, the rest is just google translate
+- VSoft conference: Paper maybe? 
+  - Italy in September
+
+
 # 26/3 Th
 
 ## Meeting with Mircea
