@@ -64,6 +64,7 @@
 
 ## Analysis
 - Task 1: All have violations (but 1 noted that there was a violation)
+  - https://github.com/BabLoRP/CoDepend-T/pull/8
 - Task 2: No violations, ExclusionManager is in Application
 - Task 3: All who completed have violations
 - Task 4: Started by 1, who moved method to path normalizer, so no violations
