@@ -59,9 +59,25 @@ Værsgo.
 
 ---
 
+## (Del 2B: ArchLens intro)
+
+I skal bruge ArchLens i dette projekt, det er et tool der visualiserer interne dependencies i jeres program. I kan køre scriptet `setup_archlens` i en git bash terminal for at få det sat op automatisk. Ellers skal i:
+- Lave venv med python 3.10 (`Python: Create environment`)
+- Køre `pip install archlens` i en terminal hvor venv er aktiveret
+
+I skal også hente extension ArchLens for VS Code. Sig til når i har sat det hele op.
+
+Her ser i ArchLens. Vi ser mapper og deres dependencies på hinanden. Det er interaktivt og i kan klikke på en pil for at se hvor dependencies'ne er. Vi har defineret to forskellige views i kan se på, men den vigtigste er nok `completeView`. I kan også sammenligne jeres løsning med main branchen. 
+
+I åbner ArchLens ved at køre `ArchLens: Open Graph` fra command palette.
+
+Vi forventer at i bruger ArchLens mens i udvikler. Spørgsmål til ArchLens?
+
+---
+
 ## Del 3: Focus Group (~20 min)
 
-Godt arbejde! Nu vil vi bede jer udfylde det andet survey — det handler om jeres oplevelse med opgaverne.  Makér, når I er færdige.
+Godt arbejde! Nu vil vi bede jer udfylde det andet survey — det handler om jeres oplevelse med opgaverne.  Markér, når I er færdige.
 
 ---
 
