@@ -113,6 +113,7 @@
 
 # 13/4 16.30-19.30
 - LOTS of setup issues :(
+- Freddy: Git branches not from trunk, but commits should still be incremental
 
 ## During tasks
 - Start time 17.40
