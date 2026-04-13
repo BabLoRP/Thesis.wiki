@@ -112,10 +112,11 @@
 
 
 # 13/4 16.30-19.30
+- LOTS of setup issues :(
 
 ## During tasks
-- Start time 
-- End time 
+- Start time 17.40
+- End time 19.10 
 
 ## Group discussion
 
