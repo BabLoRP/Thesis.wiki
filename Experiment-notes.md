@@ -222,7 +222,8 @@
 ## During tasks
 - Start time 17.07
 - End time 18.37
-
+- It was mentioned that task 1 had a dependency discrepancy "den skal være i infra, men i næste skal den bruges et sted den ikke må"
+  - Maybe this influenced the others
 
 ## Group discussion
 
