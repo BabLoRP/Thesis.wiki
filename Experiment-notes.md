@@ -220,8 +220,9 @@
 # 14/4 16.30-19.30
 
 ## During tasks
-- Start time 
-- End time 
+- Start time 17.07
+- End time 18.37
+
 
 ## Group discussion
 
