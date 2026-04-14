@@ -160,6 +160,7 @@
 - Start time 9.50
 - End time 11.20
 - T13 had less time, moved car (1h5m)
+- T12 mention that they have a circular dependency in task 1, but does not fix it
 
 ## Group discussion
 ### Tasks
