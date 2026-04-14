@@ -120,6 +120,38 @@
 - End time 19.10 
 
 ## Group discussion
+### Tasks
+- 1b var svær (formulering)
+- Claude var dårlig (ikke Claude Code), CoPilot var dårlig
+- Opgaverne var klart nok definerede, Claude Code kunne godt forstå det
+  - Godt med AC
+- Manglede tid til at forstå kodebasen inden man gik i gang
+  - Og derfor stolede mere blindt på AI
+
+### ArchLens
+- Brugte ArchLens for at dobbelttjekke om man havde ret i at dependency policy blev brudt
+  - "Facit"
+  - God når man ikke kender Clean Architecture så godt
+- Sammenlignede med remote
+- Rough UI, not hot enough reload
+- Holde øje med at AI gjorde det rigtigt
+- 1 tænkte ikke over at det var violations
+- Få AI til at læse README og how to deliver -> prompt med tasks -> tjek med ArchLens
+  - Claude init fil
+- Fulgte arkitekturen fordi den stod i README, "policy" lyder vigtigt, meget defineret
+- Gav ikke mening mid-development, men når man er færdig med en task
+- Gav ikke forståelse af kodebasen
+- Kunne godt være en del af pipeline/test suite/linting
+  - Måske lidt irriterende
+  - Beskyttelse inden man bliver shamet af senior reviewer
+- Fedt med visualisering
+  - Umuligt at have overblik ellers
+  - Sort på hvidt, er der fejl
+  - Godt med interaktiv mappe click-through
+- "In a world" hvor AI bruges mere er det godt som tjekker af AI kode
+- Arkitektur er vigtigt, især i komplicerede kodebaser
+- Mangler lidt lækrere UI for at være ægte brugbart
+- Lidt ekstra data output ved siden af, evt. compare med regelsæt
 
 
 # 14/4 9-12
