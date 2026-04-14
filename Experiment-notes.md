@@ -226,6 +226,46 @@
   - Maybe this influenced the others
 
 ## Group discussion
+- Mangler kollegaer at sparre med, især når man ikke bruger sproget til hverdag
+- God udfordring at holde styr på arkitekturen
+- Tidspres, kvalitet faldt til sidst "konsulenthjerne"
+- Post survey satte refleksioner i gang, måske man ikke fulgte arkitekturen
+- Task 1 gjorde en aware, da det var tydeligt man kunne komme til at bryde arkitekturen
+- Arkitektur lød som hard requirement i readme
+- Kunne være fedt med live graph med dependencies (hæhæ)
+  - Men lidt biased af at kode basen lavede PUML
+- 1 glemte dependency policy helt
+- Claude + human review
+  - Claude fik MD filerne
+  - Kiggede efter patterns (fx dependency injection)
+  - Samme som normalt workflow, hvis en evt. kunde ville tillade det
+- CoPilot direkte i VSCode med flere modeller
+  - Bruges til "rugbrødsarbejde"
+  - Fik også README
+  - Koder selv samtidig
+- Holdt øje med imports AI havde indført
+  - "Det man burde have gjort..."
+- 1 havde mere fokus på AC
+- Ikke så mange linjer kode required, udfordringen var mere forståelse og overblik
+- 1 er vant til at arkitekturen er vigtig, går op i strukturen
+- Jo større kodebase, jo mere bliver arkitekturen prioriteret
+  - Ved mindre projekter er læsbarhed vigtigt, men ikke arkitektur nødvendigvis
+- At have udtænkt en struktur kan hjælpe AI rigtigt på vej
+- Skal kunne kigge sine kolleager i øjnene
+- Når man har taget i mod dårlige projekter bliver man mere obs. på selv at lave noget godt
+- Visualisering kunne have hjulpet (sagt med blink i øjet)
+- Mangler ofte dokumentation, både på system og på tasks
+  - Her var tasks meget specifikt beskrevet
+  - Men mangler overblik og årsag til tasks, ikke en del af design processen
+  - Er at følge kravene godt nok?
+- Rules igen, arkitektur tests
+- Ønske om live dokumentation, men obs. på store projekter, hvad skal dybden være
+- Imports er tydelige dependencies, måske andre typer dependencies kunne være relevante
+- Folk betaler for software der virker, ikke for non-functional ting som arkitektur og quality
+- Funktionelle requirements er altid vigtigst
+- Kan føles ærgerligt ikke at have tid til at prioritere non-functional stuff
+  - Bruger nogle gange egen tid på det
+  - Kunden gider ikke betale for det
 
 
 # 15/4 16.30-19.30
