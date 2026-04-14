@@ -159,8 +159,12 @@
 ## During tasks
 - Start time 9.50
 - End time 11.20
+- T13 had less time, moved car (1h5m)
 
 ## Group discussion
+### Tasks
+
+### ArchLens
 
 
 # 14/4 16.30-19.30
