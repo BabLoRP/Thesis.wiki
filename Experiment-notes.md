@@ -161,11 +161,60 @@
 - End time 11.20
 - T13 had less time, moved car (1h5m)
 - T12 mention that they have a circular dependency in task 1, but does not fix it
+- T14 did not use ArchLens, did not finish task 1, had git issues all the way through
+
 
 ## Group discussion
 ### Tasks
+- Velbeskrevne tasks, men svært at vide om man skulle tænke mere end the basic solution
+  - Hvad skal man gøre når man finder en violation?
+  - Usikker i eksperiment setuppet
+- Har LIGE haft forelæsning med Mircea, attention bias
+  - Men mere farvet af visualisering fra ArchLens
+- Taskene var fine nok, men langt væk fra normale arbejdsopgaver, så svært
 
 ### ArchLens
+- 1 så at der var fejl, fixede det ikke
+- 1 brugte meget tid på at fixe de policy violations den fandt
+- "Gamified"
+- Rart med visuel feedback
+- En form for statisk test der sker før push
+  - Nice, brugbart
+- Hurtig feedback loops, det man "craver" som udvikler
+- "Billig test"
+- 1 havde åben hele tiden
+- 1 åbnede efter hver delopgave
+  - Manglede skærmplads ift. at have åben hele tiden
+- 1 ignorerede den til sidst, fokus på at løse opgaverne
+  - Men var stadig glad for visuel feedback
+- 1 nåede ikke helt langt nok, men fik en formodning om at der nok ville være issues
+  - Der ville komme teknisk gæld på et tidspunkt
+- Rart som tool til et team, vi er enige om at policies skal holde, pilene skal vende rigtigt
+- Godt i en AI verden, man skal bare være enige om tid vs kvalitet/arkitektur
+- Mistænkte at det var imports, hackede pilen væk ved at bruge direkte path i koden og ikke import
+- Havde ikke spottet issues uden ArchLens
+- Godt til formidling når funktionalitet ikke er eneste parameter
+  - Ofte ikke den højeste prioritet
+- Nemt at bruge, hurtigt
+- Savner recommendations eller lignende, hvordan fixer jeg issues
+  - Highlighter ikke forkerte pile, de kunne godt være røde/markerede
+  - Igen, rule set :)
+  - Mangler analyse, ikke bare redegørelse
+  - Ikke nødvendigvis forceret, men obs. på at her er noget der måske er problematisk
+- Godt til onboarding eller nye større features
+- Særlig godt i en AI verden
+- Brugte kun complete view
+- Brugte IKKE compare with remote, men det ser smart ud
+- (GitHub actions ved PR lyder mere fornuftigt end i IDE)
+
+
+### Arkitektur og AI
+- Tester perspektiv: Hvis man ikke følger arkitekturen vil det gå galt
+- Arkitektur skaber forståelighed til mennesker
+  - Men hvad hvis alt er AI-kodet alligevel?
+  - Arkitektur er også en måde at holde multi-agent workflows "on track"
+- Forretningskritiske områder skal stadig være læsbart for mennesker
+  - Human-in-the-loop
 
 
 # 14/4 16.30-19.30
