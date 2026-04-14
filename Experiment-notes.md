@@ -157,8 +157,8 @@
 # 14/4 9-12
 
 ## During tasks
-- Start time 
-- End time 
+- Start time 9.50
+- End time 11.20
 
 ## Group discussion
 
