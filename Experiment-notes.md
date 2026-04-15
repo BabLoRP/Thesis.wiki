@@ -269,10 +269,11 @@
 
 
 # 15/4 16.30-19.30
+- Mads is using Babette's PC
 
 ## During tasks
-- Start time 
-- End time 
+- Start time 17.18 
+- End time 18.48
 
 ## Group discussion
 
