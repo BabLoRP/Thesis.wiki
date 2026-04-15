@@ -282,6 +282,40 @@
 
 ## Group discussion
 
+### Tasks
+- Langt væk fra normale arbejdsopgaver
+- Hvordan er strukturen lige? Initial forståelse
+
+### ArchLens
+- README og ArchLens sagde at der var forkerte dependencies
+  - Hvad gør man så lige
+- Lækkert med overblik med graf
+  - Især når det er lang tid siden man har lavet C#
+- Nemt at gå til
+- Ud af øjenkrogen kunne man se ændringerne
+  - Blev reminded, hvis den var lukket havde man nok ikke opdaget det
+- Svært at overskue hvordan det hele hænger sammen, fedt med visuelt overblik
+- Især godt når man er ny på et projekt
+- Når man skal bruge information hurtigt er en README for lang
+  - ArchLens giver lynhurtigt overblik over specifikt violations
+- Især med én skærm, ikke plads til README, ArchLens fyldte en del
+- Åben konstant, men ikke konstant fokus på det
+- ArchLens en del af flow: Implementer -> build -> test -> ArchLens
+  - Lukkede ned hver gang, åbnede den ved hver færdig implementation
+- Måske speed er et problem ved større projekter
+- Største issue: Pladsmangel på skærm
+- Mentalt dobbelttjek efter implementation
+- En form for støttehjul, keep on track
+- Visualiseringen ændrede ikke noget som sådan, ikke nogle argumenter eller lignende
+- Logik vs arkitektur modarbejdede lidt hinanden
+  - Logik er meget individuelt
+- Fulgte bare reglerne, satte ikke spørgsmålstegn siden man ikke kender projektet
+- Mest brugbart ved indledende stadier af et projekt
+- Primært for arkitekter, udviklere kan følge en struktur, men først når den reelt er der
+- En måde at blive mere familiær med projektet, godt når man er usikker og ny
+- Godt til peer review som del af pipeline
+- Der skal være en struktur før det er brugbart
+
 
 # 19/4 9-12
 
