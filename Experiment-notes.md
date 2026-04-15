@@ -269,11 +269,16 @@
 
 
 # 15/4 16.30-19.30
-- Mads is using Babette's PC
+- Mads is using Babette's PC (which is slow)
+- All professionals, two senior software engineers (wauw)
 
 ## During tasks
 - Start time 17.18 
 - End time 18.48
+- Sebastian is struggling with understanding task 1
+- Mads is struggling with the speed
+- Mads is not using AI very often
+
 
 ## Group discussion
 
