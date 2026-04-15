@@ -1,3 +1,18 @@
+# 15/4 W
+
+## Meeting with Mircea
+- Test status
+  - Two left
+- Setup issues: Document it in issues
+  - Should the people with issues still be included in the data?
+  - Own category, or include with footnote
+- Main result should only answer research question, not too much discussion if it is not directly relevant to RQ
+- Thematic analysis, read through, add codes for relevant topics, compress information
+- Report: Dream is to write a real paper with Git truck for Vissoft conference
+  - Deadline in June
+  - 10 pages should be enough, no requirements for thesis, a bit more with figures is okay
+
+
 # 10/4 F
 
 ## Meeting with Mircea
@@ -10,7 +25,7 @@
   - There are many places with strict rules, it is not used much. ArchLens is different
   - ArchLens as an onboarding tool
 - Important quotes we translate, the rest is just google translate
-- VSoft conference: Paper maybe? 
+- Vissoft conference: Paper maybe? 
   - Italy in September
 
 
