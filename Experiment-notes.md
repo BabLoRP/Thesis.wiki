@@ -320,8 +320,8 @@
 # 19/4 9-12
 
 ## During tasks
-- Start time 
-- End time 
+- Start time 9:45
+- End time 11:15
 
 ## Group discussion
 
