@@ -322,6 +322,56 @@
 ## During tasks
 - Start time 9:45
 - End time 11:15
+- Niko har underspillet hendes evner i pre survey
+- Gode erfaringer med arkitektur
+  - Især Simone
+- Meget kritiske overfor kodebasen (rip)
 
 ## Group discussion
-
+- Nogle tasks virker sværere end andre, men usikker på arkitekturen, måske snyde-opgaver/fælder
+- Lagde mærke til arkitekturen i README
+- Hvis ægte situation havde man snakket med ens team om hvor tingene burde ligge
+- Manglede noget reel dependency injection (det i Program blev ikke helt set)
+- Usynlig introduktion af teknisk gæld
+- Brød ikke grænser, men tingene lå i "forkerte" lag
+- Fortalte AI at den skulle følge arkitekturen, tjekkede imports
+- Opg. 1: Kunne godt se der var issue, men kendte ikke en god løsning
+- Ændrede også i tests, i tvivl om det var "for meget"
+- 1 tænkte ikke på arkitekturen i README'en
+- "Umuligt" at følge dependency policyen nogle gange, men fuck it
+- Mapper vs. projects, projects havde gjort det til et mere aktivt valg
+  - Specielt farligt med AI
+- Tidspres, små opgaver, get it done stemning
+  - Arkitektur ud af vinduet
+- Modsat: Man skal følge dokumenterne nøje (arbejder i det offentlige, maybe thats why)
+  - Vigtigt i hvert fald at prøve at følge
+- 1: Aktivt tanke, kender det meget fra arbejdet
+  - Hvis jeg skulle gøre det ordentligt havde det taget halvanden time bare at sætte op
+  - Kompromis mellem tasks/time og best practice
+- Hvis det kan misbruges, bliver det misbrugt
+  - Så bedre med regler
+- Compiler warnings ved build
+- Arkitektur er ikke 1-to-1 sandhed, så ikke fast regel, men bare warnings
+- .NET warnings
+- "Mærkelig" arkitektur, følger ikke normal onion (what?)
+  - Forvirrende at application og infra begge pegede på domain, og ikke på hinanden
+- Man skal lige fange arkitekturen
+- README: Et par gange
+  - Docs mappe med billeder
+- Kommer an på kultur hvor meget arkitekturen passer, og om den overhovedet er der
+- Projects + rigtig dependency injection havde lagt mere op til at følge arkitekturen
+- Jo flere eksempler i koden, jo bedre
+- Ikke meget råderum i tasksene, må man rykke ting rundt? Lægger op til at bryde arkitekturen
+- Mangler overblik over hvad changes man har indført ved hvert commit
+- Usings er go to ift. at få ide om dependencies
+- Mangler at blive opmærksom på det, evt. med visualisering
+- Commit vs. PR
+  - En del af PR linting workflow
+  - Lægger op til at få review af coworkers, de kan måske hjælpe med bedre løsning
+  - PR er convenient sted
+  - For sent efter merge
+  - Mulighed for begge, kald linter selv inden PR, eller kør automatisk på PR
+  - Det vigtigste er det er før merge
+  - What if no PR, commit direkte til main
+- Gerne visuelt, hvis tekst så gerne med farver/emojis
+- Tasks så simple man ikke kørte build og test så tit
