@@ -1,3 +1,23 @@
+# 29/4 W
+
+## Meeting with Mircea
+- Lots of future work at the end
+  - Functional vs non-functional requirements
+  - Early career
+  - AI
+- Not statistically significant, but that's okay
+- Combining what people say vs what they do
+- Quant: Lots of data, what is most important is still a work in progress
+  - Task duration, no easy solution
+    - Maybe as soon as next task is started, previous task gets no more time added
+    - Discussion point: Write down issues, how to do it better next time
+  - Heatmap: Grey should be white
+  - P-value fishing? Correlation map not good, should look for specific hypothesis
+- Qual:
+  - Thematic analysis: Quantifying the qual data somewhat (isn't that content analysis? I will check)
+  - Ideally: Peer review, so we do each our themes and compare them. Maybe not possible given time constraints + Babette isn't as much into the interviews
+- Maslows pyramid: If you don't have basic needs (understanding the language and codebase), then no energy to focus on higher level (architecture)
+
 # 15/4 W
 
 ## Meeting with Mircea
