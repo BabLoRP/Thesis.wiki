@@ -1,2 +1,3 @@
 - Using "feature development" when in reality most tasks were not new features to implement, but refactoring and such
 - Should we address the code changes made to ArchLens at all?
+- Pilot people: How to describe, and where to include?
