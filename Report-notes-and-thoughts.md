@@ -3,8 +3,6 @@
 
 - "Focus group" - correct term? Or just group interview?
 - Do we need a contribution section?
-- Introduction: Too many tools and such too early? Background or related work instead?
-  - In general: Introduction too specific
 
 # Qualitative
 - How to quote participants?
