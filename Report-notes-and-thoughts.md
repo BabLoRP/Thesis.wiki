@@ -2,6 +2,8 @@
 - Perceived diffifuctly and confidence own sub-subsection maybe?
 
 - "Focus group" - correct term? Or just group interview?
+- Do we need a contribution section?
+- Introduction: Too many tools and such too early? Background instead?
 
 # Qualitative
 - How to quote participants?
