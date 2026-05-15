@@ -1,8 +1,7 @@
-- Data analysis needs an introduction: What data is the focus, what will we do with it? Participant vs task-level
-- Perceived diffifuctly and confidence own sub-subsection maybe?
-
 - "Focus group" - correct term? Or just group interview?
 - Do we need a contribution section?
+- How to add markdown files in appendix
+- How to add surveys in appendix
 
 # Qualitative
 - How to quote participants?
