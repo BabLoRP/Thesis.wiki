@@ -5,7 +5,12 @@
 
 # CHECKLIST
 
-- [] Citations are inserted
+- [ ] Citations are inserted
 - [ ] Footnotes are inserted, and relevant
-
-[ ] Bibliography looks good
+- [ ] Bibliography looks good
+- [ ] References are inserted
+- [ ] Titles Are Pascal Case
+- [ ] Figures have text, ending with .
+- [ ] Tables have text
+- [ ] Appendix looks good
+- [ ] Naming and terms are consistent
