@@ -2,6 +2,7 @@
 - How to add markdown files in appendix
 - How to add surveys in appendix
 - Can we merge background and related work?
+- Where to actually answer RQs? As part of results or discussion? Explicitly or implicitly?
 
 # CHECKLIST
 
