@@ -14,3 +14,11 @@
 - [ ] Tables have text
 - [ ] Appendix looks good
 - [ ] Naming and terms are consistent
+  - [ ] PRs
+  - [ ] controlled experiment (no lab)
+  - [ ] control group, treatment group (singular?)
+  - [ ] group interviews
+- [ ] Abbreviations are introduced first
+  - [ ] PR
+  - [ ] PCB
+  - [ ] WCB
