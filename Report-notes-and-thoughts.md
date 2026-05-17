@@ -23,6 +23,7 @@
   - [ ] group interviews
   - [ ] dependency-policy or dependency policy?
   - [ ] Task completion time or duration? 
+  - [ ] Conformance or compliance?
 - [ ] Abbreviations are introduced first
   - [ ] PR
   - [ ] PCB
