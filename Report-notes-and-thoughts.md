@@ -2,9 +2,10 @@
 - How to add markdown files in appendix
 - How to add surveys in appendix
 - Can we merge background and related work?
-- Where to actually answer RQs? As part of results or discussion? Explicitly or implicitly?
-  - Also to conclude on hypotheses
 - Just "Interactive dependency visualisation tool" or "**Live**, interactive dependency visualisation tool"? I feel like live/hot-reload is important
+- One-sided hypotheses, should they be two-sided instead, or does that break everything?
+  - More time for treatment is a bit artificial
+- Add hypothesis for confidence?
 
 # CHECKLIST
 
@@ -21,9 +22,10 @@
   - [ ] controlled experiment (no lab)
   - [ ] control group, treatment group (singular?)
   - [ ] group interviews
-  - [ ] dependency-policy or dependency policy?
+  - [ ] Dependency policy (no - )
   - [ ] Task completion time or duration? 
   - [ ] Conformance or compliance?
+  - [ ] Hypothesis vs hypotheses
 - [ ] Abbreviations are introduced first
   - [ ] PR
   - [ ] PCB
