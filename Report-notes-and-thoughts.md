@@ -7,6 +7,7 @@
   - More time for treatment is a bit artificial
 - Add hypothesis for confidence?
 - Use of Documentation: gone for good, or write one-liner and put in appendix?
+  - It is used in theme 4
 
 # CHECKLIST
 
