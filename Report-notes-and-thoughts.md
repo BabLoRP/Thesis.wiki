@@ -34,3 +34,4 @@
   - [ ] WCB
 - [ ] We agree on tense (future, past etc.)
 - [ ] Research questions are appropriate, and answered
+- [ ] z vs s / British vs American Enlgish
