@@ -6,6 +6,7 @@
 - One-sided hypotheses, should they be two-sided instead, or does that break everything?
   - More time for treatment is a bit artificial
 - Add hypothesis for confidence?
+- Use of Documentation: gone for good, or write one-liner and put in appendix?
 
 # CHECKLIST
 
