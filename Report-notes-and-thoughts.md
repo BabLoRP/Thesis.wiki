@@ -26,3 +26,4 @@
   - [ ] PR
   - [ ] PCB
   - [ ] WCB
+- [ ] We agree on tense (future, past etc.)
