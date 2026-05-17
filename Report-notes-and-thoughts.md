@@ -22,8 +22,10 @@
   - [ ] control group, treatment group (singular?)
   - [ ] group interviews
   - [ ] dependency-policy or dependency policy?
+  - [ ] Task completion time or duration? 
 - [ ] Abbreviations are introduced first
   - [ ] PR
   - [ ] PCB
   - [ ] WCB
 - [ ] We agree on tense (future, past etc.)
+- [ ] Research questions are appropriate, and answered
