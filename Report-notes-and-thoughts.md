@@ -3,6 +3,7 @@
 - How to add surveys in appendix
 - Can we merge background and related work?
 - Where to actually answer RQs? As part of results or discussion? Explicitly or implicitly?
+- Just "Interactive dependency visualisation tool" or "**Live**, interactive dependency visualisation tool"? I feel like live/hot-reload is important
 
 # CHECKLIST
 
