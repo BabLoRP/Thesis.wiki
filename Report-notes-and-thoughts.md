@@ -1,5 +1,6 @@
 - Do we need a contribution section?
 - How to add markdown files in appendix
+  - Looks awful right now. Try to fix in md or just use link to repo or add screenshot or what?
 - How to add surveys in appendix
 - Can we merge background and related work?
 - Just "Interactive dependency visualisation tool" or "**Live**, interactive dependency visualisation tool"? I feel like live/hot-reload is important
