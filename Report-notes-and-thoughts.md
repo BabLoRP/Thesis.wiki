@@ -4,12 +4,7 @@
   - README also has images
 - How to add surveys in appendix
 - Can we merge background and related work?
-- Just "Interactive dependency visualisation tool" or "**Live**, interactive dependency visualisation tool"? I feel like live/hot-reload is important
-- One-sided hypotheses, should they be two-sided instead, or does that break everything?
-  - More time for treatment is a bit artificial
-- Add hypothesis for confidence?
-- Use of Documentation: gone for good, or write one-liner and put in appendix?
-  - It is used in theme 4
+- Update research question to match higher expected time spent
 
 # CHECKLIST
 
@@ -34,6 +29,7 @@
   - [ ] PR
   - [ ] PCB
   - [ ] WCB
+  - [ ] MWU
 - [ ] We agree on tense (future, past etc.)
 - [ ] Research questions are appropriate, and answered
 - [ ] z vs s / British vs American Enlgish
