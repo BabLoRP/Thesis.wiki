@@ -1,6 +1,7 @@
 - Do we need a contribution section?
 - Can we merge background and related work?
 - Threats to validity vs limitations
+- Should we split RQ2? To have task duration and confidence separate?
 
 # CHECKLIST
 
