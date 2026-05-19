@@ -27,5 +27,9 @@
   - [ ] WCB
   - [ ] MWU
 - [ ] We agree on tense (future, past etc.)
+  - [Read here](https://proofreading.org/blog/verb-tenses-in-academic-writing-by-section/)
+  - Intro, background are present
+  - Methodology and results are past
+  - Discussion and conclusion are present, unless when we mention results, then it is past
 - [ ] Research questions are appropriate, and answered
 - [ ] z vs s / British vs American Enlgish
