@@ -2,6 +2,7 @@
 - Can we merge background and related work?
 - Threats to validity vs limitations
 - Should we split RQ2? To have task duration and confidence separate?
+- Post-experiment or post-implementation group interviews?
 
 # CHECKLIST
 
