@@ -3,6 +3,9 @@
 - Threats to validity vs limitations
 - Should we split RQ2? To have task duration and confidence separate?
 - Post-experiment or post-implementation group interviews?
+- Appendix: 
+  - Add introduction text (with the "must use ArchLens" part)
+  - Add interview guide
 
 # CHECKLIST
 
