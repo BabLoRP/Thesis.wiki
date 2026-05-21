@@ -6,8 +6,6 @@
 
 # Notes for thematic analysis
 - Treatment quote for theme 1
-- Split theme 1: func over non-func & enforcement
-- PR tekster
 - Hvad man må og ikke må "i am just a small developer"
 
 # CHECKLIST
