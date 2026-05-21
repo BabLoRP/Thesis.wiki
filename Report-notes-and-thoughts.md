@@ -1,11 +1,7 @@
-- Do we need a contribution section?
-- Can we merge background and related work?
-- Threats to validity vs limitations
 - Should we split RQ2? To have task duration and confidence separate?
 - Post-experiment or post-implementation group interviews?
 
 # Notes for thematic analysis
-- Treatment quote for theme 1
 - Hvad man må og ikke må "i am just a small developer"
 
 # CHECKLIST
