@@ -35,3 +35,5 @@
   - Discussion and conclusion are present, unless when we mention results, then it is past
 - [ ] Research questions are appropriate, and answered
 - [ ] z vs s / British vs American Enlgish
+- [ ] [Follows Mirceas guidelines](https://github.com/mircealungu/student-projects/tree/master/writing_guidelines)
+- [ ] [Follows IEEE standards](https://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE-Editorial-Style-Manual-for-Authors.pdf)
