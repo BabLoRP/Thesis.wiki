@@ -1,5 +1,6 @@
 - Should we split RQ2? To have task duration and confidence separate?
 - Post-experiment or post-implementation group interviews?
+- Questionnaire or survey?
 
 # Notes for thematic analysis
 - Hvad man må og ikke må "i am just a small developer"
