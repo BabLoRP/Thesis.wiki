@@ -3,6 +3,7 @@
 
 # Notes for thematic analysis
 - Hvad man må og ikke må "i am just a small developer"
+- Naming of group discussions
 
 # CHECKLIST
 
