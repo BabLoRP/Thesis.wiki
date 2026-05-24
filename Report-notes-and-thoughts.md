@@ -1,10 +1,12 @@
-- Should we split RQ2? To have task duration and confidence separate?
-- Post-experiment or post-implementation group interviews?
-- Questionnaire or survey?
+# TO DO
 
-# Notes for thematic analysis
-- Hvad man må og ikke må "i am just a small developer"
-- Naming of group discussions
+- [ ] Add figures in appendix
+- [ ] Find final citation, or rephrase/delete
+- [ ] Future work
+- [ ] Check that conclusion and abstract match
+- [ ] Fix conclusion validity
+- [ ] Lottes comments in results (plus a couple in other sections)
+
 
 # CHECKLIST
 
@@ -20,11 +22,13 @@
   - [ ] PRs
   - [ ] controlled experiment (no lab)
   - [ ] control group, treatment group (singular?)
-  - [ ] group interviews
+  - [ ] Group discussions
   - [ ] Dependency policy (no - )
   - [ ] Task completion time or duration? 
   - [ ] Conformance or compliance?
   - [ ] Hypothesis vs hypotheses
+  - [ ] Questionnaire
+  - [ ] Post-experiment
 - [ ] Abbreviations are introduced first
   - [ ] PR
   - [ ] PCB
