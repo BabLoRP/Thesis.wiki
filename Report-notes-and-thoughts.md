@@ -1,8 +1,7 @@
-# TO DO
+# Mircea
 
-- Add figures in appendix
-- RQ2 split in two?
-
+- RQ2 split in two? Or remove confidence?
+- Titles
 
 # CHECKLIST
 
