@@ -30,6 +30,7 @@
   - [ ] PCB
   - [ ] WCB
   - [ ] MWU
+- [ ] Intentional architectural erosion - cursive first time, or every time?
 - [ ] We agree on tense (future, past etc.)
   - [Read here](https://proofreading.org/blog/verb-tenses-in-academic-writing-by-section/)
   - Intro, background are present
