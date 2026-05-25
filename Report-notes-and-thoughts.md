@@ -1,12 +1,11 @@
 # TO DO
 
-- [ ] AGREEMENT ON STUDENTS VS FULL-TIME
 - [ ] Add figures in appendix
 - [ ] Find final citation, or rephrase/delete
 - [X] Future work
 - [ ] Check that conclusion and abstract match
-- [ ] Fix conclusion validity
-- [ ] Lottes comments in results (plus a couple in other sections)
+- [X] Fix conclusion validity
+- [X] Lottes comments in results (plus a couple in other sections)
 
 
 # CHECKLIST
