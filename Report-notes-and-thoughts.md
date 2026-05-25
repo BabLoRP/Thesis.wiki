@@ -1,7 +1,8 @@
 # Mircea
 
 - RQ2 split in two? Or remove confidence?
-- Titles
+- Title
+- Survey answers in appendix?
 
 # CHECKLIST
 
