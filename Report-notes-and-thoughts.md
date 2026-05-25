@@ -1,11 +1,7 @@
 # TO DO
 
-- [ ] Add figures in appendix
-- [ ] Find final citation, or rephrase/delete
-- [X] Future work
-- [ ] Check that conclusion and abstract match
-- [X] Fix conclusion validity
-- [X] Lottes comments in results (plus a couple in other sections)
+- Add figures in appendix
+- RQ2 split in two?
 
 
 # CHECKLIST
