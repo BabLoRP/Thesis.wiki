@@ -6,7 +6,7 @@
 
 # CHECKLIST
 
-- [ ] Citations are inserted
+- [X] Citations are inserted
 - [ ] Footnotes are inserted, and relevant
 - [ ] Bibliography looks good
 - [ ] References are inserted
