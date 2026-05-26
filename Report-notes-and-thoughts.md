@@ -30,8 +30,9 @@
   - [ ] Hypothesis vs hypotheses
   - [ ] Questionnaire
   - [ ] Post-experiment
+  - [ ] Intentioal erosion or intentional _architectural _erosion
 - [ ] Abbreviations are introduced first
-  - [ ] PR
+  - [X] PR
   - [ ] PCB
   - [ ] WCB
   - [ ] MWU
