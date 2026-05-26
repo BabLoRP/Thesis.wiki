@@ -19,8 +19,8 @@
 
 # CHECKLIST
 
-- [ ] Citations are inserted
-- [ ] Footnotes are inserted, and relevant
+- [X] Citations are inserted
+- [X] Footnotes are inserted, and relevant
 - [ ] Bibliography looks good
 - [ ] References are inserted
 - [ ] Titles Are Pascal Case
@@ -41,10 +41,8 @@
   - [ ] Intentioal erosion or intentional _architectural _erosion
 - [ ] Abbreviations are introduced first
   - [X] PR
-  - [ ] PCB
-  - [ ] WCB
   - [ ] MWU
-- [ ] Intentional architectural erosion - cursive first time, or every time?
+- [X] Intentional architectural erosion - cursive first time
 - [ ] We agree on tense (future, past etc.)
   - [Read here](https://proofreading.org/blog/verb-tenses-in-academic-writing-by-section/)
   - Intro, background are present
