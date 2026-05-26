@@ -1,12 +1,12 @@
 # Mircea
 
 - RQ2 split in two? Or remove confidence?
-- Title
-- Survey answers in appendix?
 - Participant demographics in methodology or results?
+- Title
 - Exam
   - Length of presentation
   - What q's to expect
+- Survey answers in appendix?
 
 # CHECKLIST
 
