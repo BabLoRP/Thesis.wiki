@@ -1,5 +1,6 @@
 # Mircea
 
+- Figures, archlens screenshot
 - RQ2 split in two? Or remove confidence?
 - Participant demographics in methodology or results?
 - Title
@@ -8,6 +9,13 @@
   - Length of presentation
   - What q's to expect
 - Survey answers in appendix?
+
+
+# Title ideas
+
+- Intentional Architectural Erosion: When/Why Visualisation Is Not Enough
+- Intentional Architectural Erosion: When/Why Awareness Is Not Enough
+
 
 # CHECKLIST
 
