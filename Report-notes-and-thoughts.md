@@ -3,6 +3,7 @@
 - RQ2 split in two? Or remove confidence?
 - Participant demographics in methodology or results?
 - Title
+- Future work: 2 or 4?
 - Exam
   - Length of presentation
   - What q's to expect
