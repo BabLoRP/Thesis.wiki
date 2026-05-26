@@ -1,17 +1,8 @@
-- RQ2 split in two? Or remove confidence?
-  - Remove, move confidence to discussion
-- Participant demographics in methodology or results?
-  - Methodology
-- Exam
-  - Length of presentation
-    - 15-20 min
-  - What q's to expect
-    - Reproducability, limitations
-
-# Lotte
-
-- Thematic analysis export
-- Confidence
+# Exam
+- Length of presentation
+  - 15-20 min
+- What q's to expect
+  - Reproducability, limitations
 
 
 # Title ideas
