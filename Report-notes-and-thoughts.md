@@ -1,14 +1,17 @@
-# Mircea
-
-- Figures, archlens screenshot
 - RQ2 split in two? Or remove confidence?
+  - Remove, move confidence to discussion
 - Participant demographics in methodology or results?
-- Title
-- Future work: 2 or 4?
+  - Methodology
 - Exam
   - Length of presentation
+    - 15-20 min
   - What q's to expect
-- Survey answers in appendix?
+    - Reproducability, limitations
+
+# Lotte
+
+- Thematic analysis export
+- Confidence
 
 
 # Title ideas
