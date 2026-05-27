@@ -35,7 +35,7 @@
   - [ ] Intentioal erosion or intentional _architectural _erosion
 - [ ] Abbreviations are introduced first
   - [X] PR
-  - [ ] MWU
+  - [X] MWU
 - [X] Intentional architectural erosion - cursive first time
 - [ ] We agree on tense (future, past etc.)
   - [Read here](https://proofreading.org/blog/verb-tenses-in-academic-writing-by-section/)
@@ -43,6 +43,6 @@
   - Methodology and results are past
   - Discussion and conclusion are present, unless when we mention results, then it is past
 - [X] Research questions are appropriate, and answered
-- [ ] z vs s / British vs American Enlgish
+- [X] z vs s / British vs American Enlgish
 - [ ] [Follows Mirceas guidelines](https://github.com/mircealungu/student-projects/tree/master/writing_guidelines)
 - [ ] [Follows IEEE standards](https://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE-Editorial-Style-Manual-for-Authors.pdf)
