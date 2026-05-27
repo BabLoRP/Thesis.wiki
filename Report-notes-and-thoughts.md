@@ -15,9 +15,9 @@
 
 - [X] Citations are inserted
 - [X] Footnotes are inserted, and relevant
-- [ ] Bibliography looks good
-- [ ] References are inserted
-- [ ] Titles Are Pascal Case
+- [X] Bibliography looks good
+- [X] References are inserted
+- [X] Titles Are Pascal Case
 - [X] Figures have text, ending with .
 - [X] Tables have text
 - [ ] Appendix looks good
@@ -42,7 +42,7 @@
   - Intro, background are present
   - Methodology and results are past
   - Discussion and conclusion are present, unless when we mention results, then it is past
-- [ ] Research questions are appropriate, and answered
+- [X] Research questions are appropriate, and answered
 - [ ] z vs s / British vs American Enlgish
 - [ ] [Follows Mirceas guidelines](https://github.com/mircealungu/student-projects/tree/master/writing_guidelines)
 - [ ] [Follows IEEE standards](https://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE-Editorial-Style-Manual-for-Authors.pdf)
